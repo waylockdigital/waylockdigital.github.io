@@ -1,0 +1,1266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Waylock Digital | Websites, Branding &amp; Digital Solutions — Qonce &amp; Eastern Cape</title>
+  <meta name="description" content="Waylock Digital builds fast, mobile-ready websites with WhatsApp booking, Google Maps setup, company profiles, and custom digital tools for businesses in Qonce, Bhisho, and the Eastern Cape. WhatsApp 083 465 6946." />
+  <link rel="icon" type="image/svg+xml" href="waylock-logo.svg" />
+  <style>
+    :root {
+      --bg-main: #080c15;
+      --bg-surface: #0d1424;
+      --bg-card: #121c30;
+      --bg-card-hover: #182540;
+      --border: #233554;
+      --text-primary: #ffffff;
+      --text-secondary: #d7e4f8;
+      --text-muted: #94aacd;
+
+      /* Matched directly to waylock-logo.jpg */
+      --cyan: #22d3ee;
+      --blue: #2563eb;
+      --blue-bright: #3b82f6;
+      --gold: #facc15;
+      --gold-hover: #fde047;
+      --white: #ffffff;
+
+      --radius: 16px;
+      --max-width: 1160px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 18px;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, sans-serif;
+      background-color: var(--bg-main);
+      color: var(--text-primary);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Top Brand Bar */
+    .brand-bar {
+      height: 5px;
+      width: 100%;
+      background: linear-gradient(90deg, var(--cyan) 0%, var(--blue) 55%, var(--gold) 100%);
+      position: fixed;
+      top: 0;
+      left: 0;
+      z-index: 1000;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 5px;
+      z-index: 999;
+      background: rgba(8, 12, 21, 0.94);
+      backdrop-filter: blur(14px);
+      border-bottom: 2px solid var(--border);
+    }
+
+    .nav-wrap {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--white);
+    }
+
+    .brand-logo {
+      width: 52px;
+      height: 52px;
+      border-radius: 12px;
+      object-fit: cover;
+      border: 2px solid rgba(34, 211, 238, 0.45);
+      box-shadow: 0 0 18px rgba(34, 211, 238, 0.22);
+      flex-shrink: 0;
+    }
+
+    .brand-text strong {
+      display: block;
+      font-size: 1.25rem;
+      font-weight: 900;
+      letter-spacing: 0.7px;
+      text-transform: uppercase;
+      line-height: 1.1;
+    }
+
+    .brand-text strong span {
+      color: var(--cyan);
+    }
+
+    .brand-text small {
+      display: block;
+      font-size: 0.76rem;
+      font-weight: 800;
+      color: var(--gold);
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.95rem;
+      transition: color 0.15s ease;
+    }
+
+    nav a:hover {
+      color: var(--cyan);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 26px;
+      border-radius: 11px;
+      font-weight: 900;
+      font-size: 1rem;
+      text-decoration: none;
+      border: 2px solid transparent;
+      cursor: pointer;
+      transition: transform 0.12s ease, background-color 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-gold {
+      background: var(--gold);
+      color: #080c15;
+      box-shadow: 0 6px 24px rgba(250, 204, 21, 0.28);
+    }
+
+    .btn-gold:hover {
+      background: var(--gold-hover);
+      color: #080c15;
+    }
+
+    .btn-cyan {
+      background: linear-gradient(135deg, var(--cyan), var(--blue-bright));
+      color: #06101f;
+      box-shadow: 0 6px 24px rgba(34, 211, 238, 0.28);
+    }
+
+    .btn-cyan:hover {
+      filter: brightness(1.08);
+      color: #06101f;
+    }
+
+    .btn-outline {
+      background: rgba(18, 28, 48, 0.7);
+      color: var(--white);
+      border: 2px solid var(--border);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--cyan);
+      color: var(--cyan);
+    }
+
+    .nav-cta {
+      padding: 10px 18px;
+      font-size: 0.92rem;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 72px 20px 68px;
+      background:
+        radial-gradient(circle at 82% 24%, rgba(34, 211, 238, 0.18), transparent 44%),
+        radial-gradient(circle at 18% 82%, rgba(37, 99, 235, 0.22), transparent 46%),
+        radial-gradient(circle at 60% 10%, rgba(250, 204, 21, 0.1), transparent 36%),
+        var(--bg-main);
+      border-bottom: 2px solid var(--border);
+    }
+
+    .container {
+      max-width: var(--max-width);
+      margin: 0 auto;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.85fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .location-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      background: rgba(34, 211, 238, 0.12);
+      border: 2px solid rgba(34, 211, 238, 0.55);
+      color: var(--cyan);
+      padding: 8px 18px;
+      border-radius: 999px;
+      font-weight: 800;
+      font-size: 0.84rem;
+      letter-spacing: 0.9px;
+      text-transform: uppercase;
+      margin-bottom: 22px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.15rem, 4.6vw, 3.45rem);
+      font-weight: 900;
+      line-height: 1.12;
+      letter-spacing: -0.6px;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 .grad {
+      background: linear-gradient(90deg, var(--cyan), var(--gold));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .hero-sub {
+      font-size: 1.14rem;
+      color: var(--text-secondary);
+      margin-bottom: 32px;
+      max-width: 640px;
+    }
+
+    .hero-sub strong {
+      color: var(--white);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 30px;
+    }
+
+    .trust-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 22px;
+      color: var(--text-muted);
+      font-size: 0.92rem;
+      font-weight: 700;
+    }
+
+    .trust-strip span {
+      color: var(--text-secondary);
+    }
+
+    .trust-strip strong {
+      color: var(--gold);
+    }
+
+    /* Hero Logo Showcase Card */
+    .logo-showcase {
+      background: linear-gradient(160deg, #0d1629 0%, #080c15 100%);
+      border: 2px solid var(--border);
+      border-top: 4px solid var(--cyan);
+      border-radius: 22px;
+      padding: 28px;
+      text-align: center;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55), 0 0 40px rgba(34, 211, 238, 0.12);
+    }
+
+    .logo-showcase img {
+      width: 100%;
+      max-width: 270px;
+      height: auto;
+      border-radius: 20px;
+      display: block;
+      margin: 0 auto 20px;
+      border: 2px solid rgba(34, 211, 238, 0.3);
+    }
+
+    .showcase-title {
+      font-size: 1.35rem;
+      font-weight: 900;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    .showcase-title span {
+      color: var(--cyan);
+    }
+
+    .showcase-sub {
+      color: var(--text-muted);
+      font-size: 0.92rem;
+      font-weight: 700;
+      margin-bottom: 18px;
+    }
+
+    .chip-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .mini-chip {
+      background: var(--bg-card);
+      border: 1.5px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 10px;
+      font-size: 0.84rem;
+      font-weight: 800;
+      color: var(--white);
+    }
+
+    .mini-chip strong {
+      display: block;
+      color: var(--gold);
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+    }
+
+    /* Sections */
+    section {
+      padding: 72px 20px;
+      border-bottom: 2px solid var(--border);
+    }
+
+    .section-tag {
+      display: inline-block;
+      color: var(--gold);
+      font-weight: 900;
+      font-size: 0.9rem;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      font-size: clamp(1.8rem, 3.6vw, 2.55rem);
+      font-weight: 900;
+      line-height: 1.18;
+      margin-bottom: 14px;
+    }
+
+    .section-lead {
+      font-size: 1.08rem;
+      color: var(--text-secondary);
+      max-width: 750px;
+      margin-bottom: 38px;
+    }
+
+    /* Portfolio Demos Grid */
+    .portfolio-section {
+      background: var(--bg-surface);
+    }
+
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 22px;
+    }
+
+    .demo-card {
+      background: var(--bg-card);
+      border: 2px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.16s ease, border-color 0.16s ease;
+    }
+
+    .demo-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--cyan);
+    }
+
+    .demo-banner {
+      padding: 24px 24px 20px;
+      position: relative;
+    }
+
+    .demo-banner.champion {
+      background: linear-gradient(135deg, #0b1b3a 0%, #1668f3 100%);
+      border-bottom: 4px solid #ffd400;
+    }
+
+    .demo-banner.aj {
+      background: linear-gradient(135deg, #1b1910 0%, #3a3110 100%);
+      border-bottom: 4px solid #facc15;
+    }
+
+    .demo-banner.bmc {
+      background: linear-gradient(135deg, #09221c 0%, #0f5140 100%);
+      border-bottom: 4px solid #10b981;
+    }
+
+    .demo-tag {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      background: rgba(8, 12, 21, 0.78);
+      color: var(--white);
+      margin-bottom: 10px;
+    }
+
+    .demo-banner h3 {
+      font-size: 1.4rem;
+      font-weight: 900;
+      color: var(--white);
+      line-height: 1.2;
+    }
+
+    .demo-banner small {
+      display: block;
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: rgba(255, 255, 255, 0.88);
+      margin-top: 4px;
+    }
+
+    .demo-body {
+      padding: 22px 24px 24px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .demo-body p {
+      color: var(--text-secondary);
+      font-size: 0.96rem;
+    }
+
+    /* Services Grid */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .service-card {
+      background: var(--bg-card);
+      border: 2px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+      transition: border-color 0.15s ease, transform 0.15s ease;
+    }
+
+    .service-card:hover {
+      border-color: var(--cyan);
+      transform: translateY(-3px);
+    }
+
+    .service-icon {
+      width: 52px;
+      height: 52px;
+      border-radius: 12px;
+      background: rgba(34, 211, 238, 0.12);
+      border: 2px solid var(--cyan);
+      display: grid;
+      place-items: center;
+      margin-bottom: 16px;
+      color: var(--gold);
+    }
+
+    .service-icon svg {
+      width: 26px;
+      height: 26px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 2.2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .service-card h3 {
+      font-size: 1.2rem;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+
+    .service-card p {
+      color: var(--text-secondary);
+      font-size: 0.96rem;
+    }
+
+    /* Pricing Grid */
+    .pricing-section {
+      background: var(--bg-surface);
+    }
+
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 22px;
+      align-items: stretch;
+    }
+
+    .price-card {
+      background: var(--bg-card);
+      border: 2px solid var(--border);
+      border-radius: var(--radius);
+      padding: 30px 26px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+    }
+
+    .price-card.popular {
+      border-color: var(--gold);
+      background: linear-gradient(180deg, #16233d 0%, var(--bg-card) 100%);
+      box-shadow: 0 12px 36px rgba(250, 204, 21, 0.12);
+    }
+
+    .popular-badge {
+      position: absolute;
+      top: -14px;
+      right: 22px;
+      background: var(--gold);
+      color: #080c15;
+      font-weight: 900;
+      font-size: 0.78rem;
+      padding: 5px 14px;
+      border-radius: 999px;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+    }
+
+    .price-card h3 {
+      font-size: 1.32rem;
+      font-weight: 900;
+      margin-bottom: 8px;
+    }
+
+    .price-amount {
+      font-size: 2.25rem;
+      font-weight: 900;
+      color: var(--cyan);
+      line-height: 1.1;
+      margin-bottom: 6px;
+    }
+
+    .price-card.popular .price-amount {
+      color: var(--gold);
+    }
+
+    .price-sub {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+
+    .price-list {
+      list-style: none;
+      display: grid;
+      gap: 11px;
+      margin-bottom: 26px;
+    }
+
+    .price-list li {
+      color: var(--text-secondary);
+      font-size: 0.96rem;
+      padding-left: 24px;
+      position: relative;
+    }
+
+    .price-list li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: var(--gold);
+      font-weight: 900;
+    }
+
+    /* Steps */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .step-card {
+      background: var(--bg-card);
+      border: 2px solid var(--border);
+      border-top: 4px solid var(--cyan);
+      border-radius: var(--radius);
+      padding: 26px;
+    }
+
+    .step-num {
+      display: inline-grid;
+      place-items: center;
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      background: var(--gold);
+      color: #080c15;
+      font-weight: 900;
+      font-size: 1.2rem;
+      margin-bottom: 14px;
+    }
+
+    .step-card h3 {
+      font-size: 1.2rem;
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+
+    .step-card p {
+      color: var(--text-secondary);
+      font-size: 0.96rem;
+    }
+
+    /* Project Starter Form */
+    .form-section {
+      background:
+        radial-gradient(circle at 85% 30%, rgba(34, 211, 238, 0.12), transparent 45%),
+        var(--bg-surface);
+    }
+
+    .contact-layout {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    .booking-box {
+      background: var(--bg-card);
+      border: 2px solid var(--border);
+      border-top: 5px solid var(--gold);
+      border-radius: var(--radius);
+      padding: 32px;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+
+    label {
+      display: block;
+      font-weight: 800;
+      font-size: 0.94rem;
+      margin-bottom: 8px;
+      color: var(--white);
+    }
+
+    input,
+    select,
+    textarea {
+      width: 100%;
+      padding: 14px 16px;
+      border-radius: 10px;
+      border: 2px solid var(--border);
+      background: var(--bg-main);
+      color: var(--white);
+      font-size: 1rem;
+      font-weight: 600;
+      font-family: inherit;
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+      outline: none;
+      border-color: var(--cyan);
+    }
+
+    textarea {
+      min-height: 105px;
+      resize: vertical;
+      margin-bottom: 20px;
+    }
+
+    .direct-card {
+      background: var(--bg-card);
+      border: 2px solid var(--cyan);
+      border-radius: var(--radius);
+      padding: 28px;
+    }
+
+    .direct-card img {
+      width: 84px;
+      height: 84px;
+      border-radius: 16px;
+      border: 2px solid rgba(34, 211, 238, 0.45);
+      margin-bottom: 16px;
+    }
+
+    .direct-card h3 {
+      font-size: 1.38rem;
+      font-weight: 900;
+      margin-bottom: 10px;
+    }
+
+    .direct-card p {
+      color: var(--text-secondary);
+      font-size: 0.96rem;
+      margin-bottom: 18px;
+    }
+
+    .info-line {
+      padding: 12px 0;
+      border-top: 1px solid var(--border);
+    }
+
+    .info-line strong {
+      display: block;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--gold);
+    }
+
+    .info-line a,
+    .info-line span {
+      font-size: 1.12rem;
+      font-weight: 800;
+      color: var(--white);
+      text-decoration: none;
+    }
+
+    .info-line a:hover {
+      color: var(--cyan);
+      text-decoration: underline;
+    }
+
+    /* Footer */
+    footer {
+      padding: 40px 20px;
+      background: #04070d;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.94rem;
+    }
+
+    .footer-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+
+    .footer-brand img {
+      width: 38px;
+      height: 38px;
+      border-radius: 9px;
+      border: 1.5px solid rgba(34, 211, 238, 0.45);
+    }
+
+    .footer-brand strong {
+      font-size: 1.15rem;
+      color: var(--white);
+      text-transform: uppercase;
+      letter-spacing: 0.7px;
+    }
+
+    @media (max-width: 880px) {
+      .hero-grid,
+      .contact-layout {
+        grid-template-columns: 1fr;
+      }
+      .logo-showcase {
+        max-width: 440px;
+        margin: 0 auto;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .nav-wrap {
+        justify-content: center;
+      }
+      nav {
+        justify-content: center;
+        gap: 14px;
+      }
+      .hero {
+        padding: 48px 16px 44px;
+      }
+      .btn {
+        width: 100%;
+      }
+      .booking-box {
+        padding: 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="brand-bar" aria-hidden="true"></div>
+
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="#top">
+        <img class="brand-logo" src="waylock-logo.jpg" alt="Waylock Digital Logo" />
+        <div class="brand-text">
+          <strong>Waylock <span>Digital</span></strong>
+          <small>Qonce • Bhisho • Eastern Cape</small>
+        </div>
+      </a>
+
+      <nav aria-label="Main navigation">
+        <a href="#work">Live Work</a>
+        <a href="#services">Services</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#start">Contact</a>
+        <a class="btn btn-gold nav-cta" href="https://wa.me/27834656946?text=Hi%20Waylock%20Digital%2C%20I%20would%20like%20to%20enquire%20about%20a%20website%20or%20digital%20service." target="_blank" rel="noopener">
+          WhatsApp 083 465 6946
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <div class="location-pill">Qonce (King William's Town) • Eastern Cape</div>
+            <h1>
+              Fast, Modern <span class="grad">Websites &amp; Digital Solutions</span> for Local Businesses
+            </h1>
+            <p class="hero-sub">
+              <strong>Waylock Digital</strong> helps workshops, contractors, guesthouses, and
+              small businesses across <strong>Qonce, Bhisho, Ginsberg &amp; Zwelitsha</strong>
+              look professional online — with direct WhatsApp bookings, Google Maps visibility,
+              and <strong>R0/month hosting options</strong>.
+            </p>
+
+            <div class="hero-actions">
+              <a class="btn btn-gold" href="https://wa.me/27834656946?text=Hi%20Waylock%20Digital%2C%20I%20would%20like%20a%20website%20for%20my%20business." target="_blank" rel="noopener">
+                WhatsApp Us Now
+              </a>
+              <a class="btn btn-cyan" href="#work">
+                View Live Local Work
+              </a>
+              <a class="btn btn-outline" href="#pricing">
+                See Pricing
+              </a>
+            </div>
+
+            <div class="trust-strip">
+              <span><strong>✓</strong> Ready in 24–48 Hours</span>
+              <span><strong>✓</strong> Works on Every Phone</span>
+              <span><strong>✓</strong> Direct WhatsApp Bookings</span>
+              <span><strong>✓</strong> Local Qonce Support</span>
+            </div>
+          </div>
+
+          <div class="logo-showcase">
+            <img src="waylock-logo.jpg" alt="Waylock Digital Shield Emblem" />
+            <div class="showcase-title">Waylock <span>Digital</span></div>
+            <div class="showcase-sub">Websites • Branding • Custom Tools</div>
+            <div class="chip-grid">
+              <div class="mini-chip">
+                <strong>Starter Sites</strong>
+                From R500
+              </div>
+              <div class="mini-chip">
+                <strong>Own .co.za</strong>
+                R950 Setup
+              </div>
+              <div class="mini-chip">
+                <strong>Hosting</strong>
+                R0 / Month Option
+              </div>
+              <div class="mini-chip">
+                <strong>Turnaround</strong>
+                1 – 2 Days
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LIVE WORK / PORTFOLIO -->
+    <section id="work" class="portfolio-section">
+      <div class="container">
+        <span class="section-tag">Live Local Demos</span>
+        <h2>Real Designs Built for Qonce Businesses</h2>
+        <p class="section-lead">
+          Tap any project below to open the live mobile-friendly prototype and test the
+          built-in WhatsApp booking experience yourself.
+        </p>
+
+        <div class="portfolio-grid">
+          <article class="demo-card">
+            <div class="demo-banner champion">
+              <span class="demo-tag">Motorsport &amp; Workshop</span>
+              <h3>Champion Motors (#15)</h3>
+              <small>35 Eales Street, Qonce</small>
+            </div>
+            <div class="demo-body">
+              <p>
+                Custom Yellow, Blue &amp; White livery built for engine builder &amp; racer
+                Dean Ball — featuring Car #15 branding, Google Maps, and direct WhatsApp booking.
+              </p>
+              <a class="btn btn-cyan" href="demos/champion-motors.html" target="_blank" rel="noopener">
+                Open Live Demo
+              </a>
+            </div>
+          </article>
+
+          <article class="demo-card">
+            <div class="demo-banner aj">
+              <span class="demo-tag">VW &amp; Opel • Mobile Mechanic</span>
+              <h3>AJ Auto Services</h3>
+              <small>Qonce, Bhisho &amp; Surrounds</small>
+            </div>
+            <div class="demo-body">
+              <p>
+                Bold dark-charcoal &amp; yellow layout tailored for mobile call-outs,
+                diagnostics, engines, clutches, and suspension repairs with location-ready WhatsApp booking.
+              </p>
+              <a class="btn btn-gold" href="demos/aj-auto-services.html" target="_blank" rel="noopener">
+                Open Live Demo
+              </a>
+            </div>
+          </article>
+
+          <article class="demo-card">
+            <div class="demo-banner bmc">
+              <span class="demo-tag">Local Motor Clinic</span>
+              <h3>Bassie Motor Clinic</h3>
+              <small>Ginsberg, Qonce</small>
+            </div>
+            <div class="demo-body">
+              <p>
+                Clean emerald-teal &amp; dark slate motor clinic website with clear service cards,
+                Ginsberg map integration, and one-tap WhatsApp quote requests.
+              </p>
+              <a class="btn btn-outline" style="border-color: #10b981; color: #34d399;" href="demos/bmc.html" target="_blank" rel="noopener">
+                Open Live Demo
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services">
+      <div class="container">
+        <span class="section-tag">What We Do</span>
+        <h2>Everything Your Business Needs to Stand Out</h2>
+        <p class="section-lead">
+          No confusing tech jargon and no overpriced agency retainers. Just clean, high-impact
+          digital work that brings paying customers straight to your phone.
+        </p>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+            </div>
+            <h3>Mobile-First Websites</h3>
+            <p>
+              Fast-loading websites designed to look crisp on phones and computers, with
+              one-tap Call, Google Maps directions, and smart WhatsApp booking forms.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <h3>Google Maps &amp; Local SEO</h3>
+            <p>
+              Get found when locals in Qonce, Bhisho, or Zwelitsha search Google for your
+              trade — complete with hours, photos, and direct WhatsApp links.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            </div>
+            <h3>Company Profiles &amp; Flyers</h3>
+            <p>
+              Professional PDF company profiles for government tenders &amp; quotes, plus
+              bold WhatsApp flyers, price lists, and custom graphic logos.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <h3>Custom Business Tools</h3>
+            <p>
+              Need an offline PC invoicing app, quote generator, stock tracker, or custom
+              automation for your shop? We build practical software tailored to your workflow.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section id="pricing" class="pricing-section">
+      <div class="container">
+        <span class="section-tag">Honest Local Pricing</span>
+        <h2>Simple Packages. Zero Hidden Fees.</h2>
+        <p class="section-lead">
+          We show you a live preview first so you can see your website on your own phone
+          before going live.
+        </p>
+
+        <div class="pricing-grid">
+          <div class="price-card">
+            <div>
+              <h3>Starter Website</h3>
+              <div class="price-amount">R500</div>
+              <div class="price-sub">Once-off • R0/month hosting</div>
+              <ul class="price-list">
+                <li>Custom dark or light mobile-friendly website</li>
+                <li>Your exact brand colors &amp; services</li>
+                <li>One-tap Call &amp; WhatsApp Booking Form</li>
+                <li>Google Maps integration</li>
+                <li>Free hosting link (waylockdigital.github.io/...)</li>
+              </ul>
+            </div>
+            <a class="btn btn-outline" href="https://wa.me/27834656946?text=Hi%20Waylock%20Digital%2C%20I%20am%20interested%20in%20the%20R500%20Starter%20Website." target="_blank" rel="noopener">
+              Choose Starter
+            </a>
+          </div>
+
+          <div class="price-card popular">
+            <span class="popular-badge">Most Popular</span>
+            <div>
+              <h3>Pro .co.za Business</h3>
+              <div class="price-amount">R950</div>
+              <div class="price-sub">Setup incl. 1st Year .co.za Domain</div>
+              <ul class="price-list">
+                <li>Everything in Starter Website</li>
+                <li>Your own <strong>yourbusiness.co.za</strong> web address</li>
+                <li>Free HTTPS padlock security &amp; fast hosting</li>
+                <li>Real workshop / business photos added</li>
+                <li>Optional <strong>R150/month</strong> updates &amp; specials plan</li>
+              </ul>
+            </div>
+            <a class="btn btn-gold" href="https://wa.me/27834656946?text=Hi%20Waylock%20Digital%2C%20I%20am%20interested%20in%20the%20R950%20Pro%20.co.za%20Website%20package." target="_blank" rel="noopener">
+              Choose Pro .co.za
+            </a>
+          </div>
+
+          <div class="price-card">
+            <div>
+              <h3>Profiles, Logos &amp; Flyers</h3>
+              <div class="price-amount">From R350</div>
+              <div class="price-sub">Fast WhatsApp &amp; Print-Ready PDFs</div>
+              <ul class="price-list">
+                <li>Tender &amp; Client Company Profiles (PDF)</li>
+                <li>Custom Graphical Logos (WhatsApp &amp; Web ready)</li>
+                <li>Facebook &amp; WhatsApp Promo Flyers</li>
+                <li>Invoice &amp; Quotation Templates</li>
+                <li>Custom PC Tools quoted per project</li>
+              </ul>
+            </div>
+            <a class="btn btn-cyan" href="https://wa.me/27834656946?text=Hi%20Waylock%20Digital%2C%20I%20would%20like%20a%20quote%20for%20a%20Company%20Profile%2C%20Logo%2C%20or%20Flyer." target="_blank" rel="noopener">
+              Request a Quote
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section>
+      <div class="container">
+        <span class="section-tag">How It Works</span>
+        <h2>Online in 3 Simple Steps</h2>
+        <p class="section-lead">
+          No complicated meetings or waiting weeks. Everything can be done easily over WhatsApp.
+        </p>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-num">1</div>
+            <h3>Send Your Details</h3>
+            <p>
+              WhatsApp us your business name, services, phone number, and favourite colors on
+              <strong>083 465 6946</strong>.
+            </p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">2</div>
+            <h3>Preview On Your Phone</h3>
+            <p>
+              We build a live preview link so you can test every button and check the look
+              yourself before we launch.
+            </p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">3</div>
+            <h3>Go Live &amp; Share</h3>
+            <p>
+              We connect your domain and publish your site — ready to put on WhatsApp,
+              Facebook, Google Maps, and business cards.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- START PROJECT / CONTACT -->
+    <section id="start" class="form-section">
+      <div class="container">
+        <span class="section-tag">Start Today</span>
+        <h2>Get Your Business Online This Week</h2>
+        <p class="section-lead">
+          Fill in the quick form below and tap the button — it opens WhatsApp with your
+          project details ready to send straight to <strong>Waylock Digital</strong>.
+        </p>
+
+        <div class="contact-layout">
+          <form class="booking-box" id="waForm">
+            <div class="form-grid">
+              <div>
+                <label for="clientName">Your Name</label>
+                <input type="text" id="clientName" placeholder="e.g. Sipho / Dean / Andre" required />
+              </div>
+              <div>
+                <label for="bizName">Business Name</label>
+                <input type="text" id="bizName" placeholder="e.g. Qonce Plumbing / Auto Clinic" required />
+              </div>
+            </div>
+
+            <div class="form-grid">
+              <div>
+                <label for="packageType">What Do You Need?</label>
+                <select id="packageType">
+                  <option value="Starter Website (R500 once-off)">Starter Website (R500 once-off)</option>
+                  <option value="Pro .co.za Business Website (R950)">Pro .co.za Website (R950 setup)</option>
+                  <option value="Company Profile / Logo / Flyer">Company Profile / Logo / Flyer</option>
+                  <option value="Google Business / Maps Setup">Google Business / Maps Setup</option>
+                  <option value="Custom App / Business Tool">Custom App / Business Tool</option>
+                </select>
+              </div>
+              <div>
+                <label for="area">Town / Area</label>
+                <input type="text" id="area" placeholder="e.g. Qonce, Bhisho, Ginsberg..." />
+              </div>
+            </div>
+
+            <div>
+              <label for="details">Tell Us About Your Business</label>
+              <textarea id="details" placeholder="What services do you offer, and what colours do you like?"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-gold" style="width: 100%; font-size: 1.08rem;">
+              Send Project Details on WhatsApp
+            </button>
+          </form>
+
+          <aside class="direct-card">
+            <img src="waylock-logo.jpg" alt="Waylock Digital Logo" />
+            <h3>Talk Directly to Us</h3>
+            <p>
+              Based right here in <strong>Qonce</strong>, serving businesses across the
+              Eastern Cape. Fast, friendly WhatsApp support.
+            </p>
+            <div class="info-line">
+              <strong>WhatsApp &amp; Call</strong>
+              <a href="tel:+27834656946">083 465 6946</a>
+            </div>
+            <div class="info-line">
+              <strong>Email</strong>
+              <a href="mailto:waylockdigital@gmail.com" style="word-break: break-all;">waylockdigital@gmail.com</a>
+            </div>
+            <div class="info-line">
+              <strong>Service Area</strong>
+              <span>Qonce • Bhisho • Ginsberg • Zwelitsha • East London &amp; Remote SA</span>
+            </div>
+            <div style="margin-top: 20px; display: grid; gap: 12px;">
+              <a class="btn btn-gold" href="https://wa.me/27834656946?text=Hi%20Waylock%20Digital%2C%20I%20would%20like%20to%20chat%20about%20a%20website." target="_blank" rel="noopener">
+                WhatsApp 083 465 6946
+              </a>
+              <a class="btn btn-outline" href="mailto:waylockdigital@gmail.com?subject=Website%20Enquiry%20-%20Waylock%20Digital">
+                Email Waylock Digital
+              </a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-brand">
+        <img src="waylock-logo.jpg" alt="Waylock Digital" />
+        <strong>Waylock Digital</strong>
+      </div>
+      <p>Websites • Company Profiles • Logos • Custom Digital Solutions</p>
+      <p style="margin-top: 6px;">Qonce (King William's Town), Eastern Cape • WhatsApp: <strong style="color: var(--gold);">083 465 6946</strong> • Email: <a href="mailto:waylockdigital@gmail.com" style="color: var(--cyan); text-decoration: none; font-weight: 800;">waylockdigital@gmail.com</a></p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("waForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      const name = document.getElementById("clientName").value.trim();
+      const biz = document.getElementById("bizName").value.trim();
+      const pkg = document.getElementById("packageType").value;
+      const area = document.getElementById("area").value.trim() || "Qonce / Eastern Cape";
+      const details = document.getElementById("details").value.trim() || "Please send me more info.";
+
+      const message =
+        "Hi Waylock Digital,\n\n" +
+        "Name: " + name + "\n" +
+        "Business: " + biz + "\n" +
+        "Interested In: " + pkg + "\n" +
+        "Area: " + area + "\n" +
+        "Details: " + details;
+
+      const url = "https://wa.me/27834656946?text=" + encodeURIComponent(message);
+      window.open(url, "_blank", "noopener");
+    });
+  </script>
+</body>
+</html>

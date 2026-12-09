@@ -1,0 +1,873 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bassie Motor Clinic (BMC) | Ginsberg, Qonce — Mechanical Repairs &amp; Servicing</title>
+  <meta name="description" content="Bassie Motor Clinic (BMC) in Ginsberg, Qonce. Trusted vehicle servicing, engine repairs, brakes, clutches, suspension, and diagnostics. Call or WhatsApp 061 519 3592." />
+  <style>
+    :root {
+      --bg-main: #060b0f;
+      --bg-surface: #0c151c;
+      --bg-card: #111e28;
+      --bg-card-hover: #162735;
+      --border: #22384a;
+      --text-primary: #ffffff;
+      --text-secondary: #d7e5ef;
+      --text-muted: #93afc4;
+
+      /* Bassie Motor Clinic Palette: Clean Emerald Teal, Sky Cyan & White on Dark Slate */
+      --teal: #10b981;
+      --teal-bright: #34d399;
+      --cyan: #38bdf8;
+      --white: #ffffff;
+
+      --radius: 14px;
+      --max-width: 1140px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 18px;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, sans-serif;
+      background-color: var(--bg-main);
+      color: var(--text-primary);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Clean Clinic Accent Bar */
+    .top-bar {
+      height: 6px;
+      width: 100%;
+      background: linear-gradient(90deg, var(--teal) 0%, var(--cyan) 65%, var(--white) 100%);
+      position: fixed;
+      top: 0;
+      left: 0;
+      z-index: 1000;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 6px;
+      z-index: 999;
+      background: rgba(6, 11, 15, 0.95);
+      backdrop-filter: blur(12px);
+      border-bottom: 2px solid var(--border);
+    }
+
+    .nav-wrap {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      text-decoration: none;
+      color: var(--white);
+    }
+
+    .brand-mark {
+      width: 54px;
+      height: 48px;
+      border-radius: 11px;
+      background: linear-gradient(135deg, var(--teal), #059669);
+      color: #04140e;
+      display: grid;
+      place-items: center;
+      font-weight: 900;
+      font-size: 1.15rem;
+      letter-spacing: 0.4px;
+      border: 2px solid var(--white);
+      flex-shrink: 0;
+    }
+
+    .brand-text strong {
+      display: block;
+      font-size: 1.24rem;
+      font-weight: 900;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+      line-height: 1.1;
+    }
+
+    .brand-text span {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: var(--teal-bright);
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.95rem;
+      transition: color 0.15s ease;
+    }
+
+    nav a:hover {
+      color: var(--teal-bright);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 26px;
+      border-radius: 10px;
+      font-weight: 900;
+      font-size: 1rem;
+      text-decoration: none;
+      border: 2px solid transparent;
+      cursor: pointer;
+      transition: transform 0.12s ease, background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-teal {
+      background: var(--teal);
+      color: #03150e;
+      box-shadow: 0 6px 22px rgba(16, 185, 129, 0.3);
+    }
+
+    .btn-teal:hover {
+      background: var(--teal-bright);
+      color: #03150e;
+    }
+
+    .btn-cyan {
+      background: var(--cyan);
+      color: #04131e;
+    }
+
+    .btn-cyan:hover {
+      background: #7dd3fc;
+      color: #04131e;
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--white);
+      border: 2px solid var(--white);
+    }
+
+    .btn-outline:hover {
+      background: var(--white);
+      color: #060b0f;
+    }
+
+    .nav-cta {
+      padding: 10px 18px;
+      font-size: 0.92rem;
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      padding: 72px 20px 64px;
+      background:
+        radial-gradient(circle at 85% 20%, rgba(16, 185, 129, 0.2), transparent 45%),
+        radial-gradient(circle at 12% 85%, rgba(56, 189, 248, 0.15), transparent 45%),
+        linear-gradient(180deg, #0a141d 0%, var(--bg-main) 100%);
+      border-bottom: 2px solid var(--border);
+    }
+
+    .container {
+      max-width: var(--max-width);
+      margin: 0 auto;
+    }
+
+    .location-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(16, 185, 129, 0.16);
+      border: 2px solid var(--teal);
+      color: var(--white);
+      padding: 8px 18px;
+      border-radius: 999px;
+      font-weight: 800;
+      font-size: 0.85rem;
+      letter-spacing: 0.9px;
+      text-transform: uppercase;
+      margin-bottom: 22px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.1rem, 5vw, 3.6rem);
+      font-weight: 900;
+      line-height: 1.12;
+      letter-spacing: -0.5px;
+      max-width: 880px;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 .highlight {
+      color: var(--teal-bright);
+    }
+
+    .hero-sub {
+      font-size: 1.18rem;
+      color: var(--text-secondary);
+      max-width: 750px;
+      margin-bottom: 34px;
+    }
+
+    .hero-sub strong {
+      color: var(--white);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 44px;
+    }
+
+    /* Quick Facts Strip */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+    }
+
+    .stat-box {
+      background: var(--bg-card);
+      border: 2px solid var(--border);
+      border-top: 4px solid var(--teal);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+    }
+
+    .stat-label {
+      font-size: 0.8rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--teal-bright);
+      margin-bottom: 4px;
+    }
+
+    .stat-value {
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: var(--white);
+    }
+
+    /* Sections */
+    section {
+      padding: 68px 20px;
+      border-bottom: 2px solid var(--border);
+    }
+
+    .section-tag {
+      display: inline-block;
+      color: var(--teal-bright);
+      font-weight: 900;
+      font-size: 0.9rem;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      font-size: clamp(1.75rem, 3.5vw, 2.5rem);
+      font-weight: 900;
+      line-height: 1.18;
+      margin-bottom: 14px;
+    }
+
+    .section-lead {
+      font-size: 1.08rem;
+      color: var(--text-secondary);
+      max-width: 740px;
+      margin-bottom: 36px;
+    }
+
+    /* Services Grid */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+
+    .service-card {
+      background: var(--bg-card);
+      border: 2px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+      transition: border-color 0.15s ease, transform 0.15s ease;
+    }
+
+    .service-card:hover {
+      border-color: var(--teal);
+      transform: translateY(-3px);
+    }
+
+    .service-icon {
+      width: 52px;
+      height: 52px;
+      border-radius: 10px;
+      background: rgba(16, 185, 129, 0.15);
+      border: 2px solid var(--teal);
+      display: grid;
+      place-items: center;
+      margin-bottom: 16px;
+      color: var(--teal-bright);
+    }
+
+    .service-icon svg {
+      width: 26px;
+      height: 26px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 2.2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .service-card h3 {
+      font-size: 1.25rem;
+      font-weight: 800;
+      margin-bottom: 10px;
+      color: var(--white);
+    }
+
+    .service-card p {
+      color: var(--text-secondary);
+      font-size: 0.98rem;
+    }
+
+    /* Why BMC Section */
+    .trust-section {
+      background: var(--bg-surface);
+    }
+
+    .trust-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .trust-card {
+      background: var(--bg-card);
+      border: 2px solid var(--border);
+      border-left: 5px solid var(--cyan);
+      border-radius: var(--radius);
+      padding: 26px;
+    }
+
+    .trust-card h3 {
+      font-size: 1.22rem;
+      font-weight: 900;
+      color: var(--teal-bright);
+      margin-bottom: 10px;
+    }
+
+    .trust-card p {
+      color: var(--text-secondary);
+      font-size: 0.98rem;
+    }
+
+    /* Booking Form */
+    .booking-box {
+      background: var(--bg-card);
+      border: 2px solid var(--border);
+      border-top: 5px solid var(--teal);
+      border-radius: var(--radius);
+      padding: 32px;
+      max-width: 800px;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 18px;
+      margin-bottom: 18px;
+    }
+
+    label {
+      display: block;
+      font-weight: 800;
+      font-size: 0.94rem;
+      margin-bottom: 8px;
+      color: var(--white);
+    }
+
+    input,
+    select,
+    textarea {
+      width: 100%;
+      padding: 14px 16px;
+      border-radius: 10px;
+      border: 2px solid var(--border);
+      background: var(--bg-main);
+      color: var(--white);
+      font-size: 1rem;
+      font-weight: 600;
+      font-family: inherit;
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+      outline: none;
+      border-color: var(--teal-bright);
+    }
+
+    textarea {
+      min-height: 110px;
+      resize: vertical;
+      margin-bottom: 20px;
+    }
+
+    /* Contact & Map */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+    }
+
+    .contact-card {
+      background: var(--bg-card);
+      border: 2px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+    }
+
+    .contact-row {
+      padding: 14px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .contact-row:last-child {
+      border-bottom: none;
+    }
+
+    .contact-row strong {
+      display: block;
+      font-size: 0.84rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--teal-bright);
+      margin-bottom: 4px;
+    }
+
+    .contact-row a,
+    .contact-row span {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--white);
+      text-decoration: none;
+    }
+
+    .contact-row a:hover {
+      color: var(--teal-bright);
+      text-decoration: underline;
+    }
+
+    .map-frame {
+      width: 100%;
+      min-height: 360px;
+      border: 2px solid var(--teal);
+      border-radius: var(--radius);
+      background: var(--bg-card);
+    }
+
+    /* Footer */
+    footer {
+      padding: 36px 20px;
+      background: #04080b;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.94rem;
+    }
+
+    footer strong {
+      color: var(--white);
+    }
+
+    .demo-note {
+      margin-top: 14px;
+      display: inline-block;
+      padding: 8px 16px;
+      border-radius: 8px;
+      background: var(--bg-card);
+      border: 1.5px solid var(--teal);
+      color: var(--text-secondary);
+      font-size: 0.86rem;
+    }
+
+    @media (max-width: 640px) {
+      .nav-wrap {
+        justify-content: center;
+      }
+      nav {
+        justify-content: center;
+        gap: 14px;
+      }
+      .hero {
+        padding: 48px 16px 44px;
+      }
+      .btn {
+        width: 100%;
+      }
+      .booking-box {
+        padding: 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="top-bar" aria-hidden="true"></div>
+
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="#top">
+        <div class="brand-mark">BMC</div>
+        <div class="brand-text">
+          <strong>Bassie Motor Clinic</strong>
+          <span>Ginsberg • Qonce</span>
+        </div>
+      </a>
+
+      <nav aria-label="Main navigation">
+        <a href="#services">Services</a>
+        <a href="#why">Why BMC</a>
+        <a href="#book">Book In</a>
+        <a href="#contact">Location</a>
+        <a class="btn btn-teal nav-cta" href="tel:+27615193592">Call 061 519 3592</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container">
+        <div class="location-pill">Ginsberg • Qonce (King William's Town)</div>
+        <h1>
+          Your Local <span class="highlight">Motor Clinic</span> for Reliable Car Care
+        </h1>
+        <p class="hero-sub">
+          <strong>Bassie Motor Clinic (BMC)</strong> in <strong>Ginsberg</strong> keeps Qonce,
+          Bhisho, and Zwelitsha moving with thorough diagnostics, honest advice, and dependable
+          mechanical repairs for all makes and models.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-teal" href="https://wa.me/27615193592?text=Hi%20Bassie%20Motor%20Clinic%2C%20I%20would%20like%20to%20book%20my%20vehicle%20in%20or%20request%20a%20quote." target="_blank" rel="noopener">
+            WhatsApp BMC Now
+          </a>
+          <a class="btn btn-cyan" href="tel:+27615193592">
+            Call 061 519 3592
+          </a>
+          <a class="btn btn-outline" href="#book">
+            Book a Checkup
+          </a>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-box">
+            <div class="stat-label">Location</div>
+            <div class="stat-value">Ginsberg, Qonce (KWT)</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-label">Phone &amp; WhatsApp</div>
+            <div class="stat-value">061 519 3592</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-label">Vehicles Serviced</div>
+            <div class="stat-value">Cars, Bakkies &amp; All Makes</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-label">Promise</div>
+            <div class="stat-value">Honest Diagnosis &amp; Fair Pricing</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services">
+      <div class="container">
+        <span class="section-tag">Clinic Services</span>
+        <h2>Complete Vehicle Care &amp; Mechanical Repairs</h2>
+        <p class="section-lead">
+          From routine servicing to urgent mechanical faults, we diagnose the root cause
+          properly and get your vehicle running smoothly again.
+        </p>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+            </div>
+            <h3>Major &amp; Minor Services</h3>
+            <p>
+              Oil and filter changes, spark plugs, belts, fluids, and full routine maintenance
+              to keep your engine healthy and prevent costly breakdowns.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+            </div>
+            <h3>Diagnostics &amp; Fault Finding</h3>
+            <p>
+              Warning light on your dashboard or strange engine noise? Accurate electronic
+              and mechanical diagnostics to find the real problem fast.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.09a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.09a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+            </div>
+            <h3>Engine Repairs &amp; Overhauls</h3>
+            <p>
+              Overheating issues, oil leaks, cylinder heads, timing belts/chains, cooling
+              systems, and full mechanical engine repairs.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 3v5M12 16v5M3 12h5M16 12h5"/></svg>
+            </div>
+            <h3>Brakes &amp; Clutch Repairs</h3>
+            <p>
+              Brake pads, discs, drums, brake fluid, clutch kits, and hydraulics — keeping
+              your stopping power and gear shifts sharp and safe.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 17l4-4 4 4 4-4 4 4"/><path d="M4 11l4-4 4 4 4-4 4 4"/><path d="M12 2v3M12 19v3"/></svg>
+            </div>
+            <h3>Suspension &amp; Steering</h3>
+            <p>
+              Shocks, ball joints, control arms, CV joints, wheel bearings, and mountings
+              repaired for a smooth, safe ride on local roads.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+            </div>
+            <h3>Pre-Trip &amp; Safety Checks</h3>
+            <p>
+              Planning a long trip or buying a pre-owned car? Bring it to BMC for a thorough
+              vehicle health inspection before you hit the road.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY BMC -->
+    <section id="why" class="trust-section">
+      <div class="container">
+        <span class="section-tag">Why Drivers Choose Us</span>
+        <h2>Trusted Care Right Here in Ginsberg</h2>
+        <p class="section-lead">
+          We treat every customer's vehicle like our own — clear feedback, solid repairs,
+          and convenient local service.
+        </p>
+
+        <div class="trust-grid">
+          <div class="trust-card">
+            <h3>Straightforward Advice</h3>
+            <p>
+              We explain what is urgent, what can wait, and give you a clear quote before
+              starting any work — no guesswork or hidden charges.
+            </p>
+          </div>
+          <div class="trust-card">
+            <h3>Convenient Ginsberg Location</h3>
+            <p>
+              No need to travel far out of town. Easy drop-off right in Ginsberg, just
+              minutes from Qonce CBD, Bhisho, and Zwelitsha.
+            </p>
+          </div>
+          <div class="trust-card">
+            <h3>Fast WhatsApp Updates</h3>
+            <p>
+              Book in, ask for a quote, or check progress on your car directly via WhatsApp
+              on <strong>061 519 3592</strong>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHATSAPP BOOKING -->
+    <section id="book">
+      <div class="container">
+        <span class="section-tag">Fast Booking</span>
+        <h2>Book Your Car In via WhatsApp</h2>
+        <p class="section-lead">
+          Enter your details below and tap the button — it opens WhatsApp with your booking
+          or quote request ready to send directly to <strong>Bassie Motor Clinic (061 519 3592)</strong>.
+        </p>
+
+        <form class="booking-box" id="waForm">
+          <div class="form-grid">
+            <div>
+              <label for="clientName">Your Name</label>
+              <input type="text" id="clientName" placeholder="e.g. Luyanda M." required />
+            </div>
+            <div>
+              <label for="vehicleInfo">Vehicle Make, Model &amp; Year</label>
+              <input type="text" id="vehicleInfo" placeholder="e.g. 2017 Toyota Corolla / VW Polo" required />
+            </div>
+          </div>
+
+          <div class="form-grid">
+            <div>
+              <label for="serviceType">Service Needed</label>
+              <select id="serviceType">
+                <option value="Major / Minor Service">Major / Minor Service</option>
+                <option value="Diagnostics / Warning Light">Diagnostics / Warning Light</option>
+                <option value="Engine Repair">Engine Repair</option>
+                <option value="Brakes / Clutch">Brakes / Clutch</option>
+                <option value="Suspension / Steering">Suspension / Steering</option>
+                <option value="Pre-Trip / Safety Check">Pre-Trip / Safety Check</option>
+                <option value="General Quote">General Quote</option>
+              </select>
+            </div>
+            <div>
+              <label for="preferredDay">Preferred Day</label>
+              <input type="text" id="preferredDay" placeholder="e.g. Tomorrow morning" />
+            </div>
+          </div>
+
+          <div>
+            <label for="details">Describe the Problem or Request</label>
+            <textarea id="details" placeholder="Tell us what your car needs or any symptoms you noticed..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-teal" style="width: 100%; font-size: 1.08rem;">
+            Send Booking Request on WhatsApp
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- CONTACT & MAP -->
+    <section id="contact">
+      <div class="container">
+        <span class="section-tag">Find Us</span>
+        <h2>Contact Bassie Motor Clinic</h2>
+        <p class="section-lead">
+          Call or WhatsApp anytime to book your vehicle in or ask for a quote.
+        </p>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <div class="contact-row">
+              <strong>Workshop Name</strong>
+              <span>Bassie Motor Clinic (BMC)</span>
+            </div>
+            <div class="contact-row">
+              <strong>Area</strong>
+              <span>Ginsberg, Qonce (King William's Town), Eastern Cape</span>
+            </div>
+            <div class="contact-row">
+              <strong>Phone &amp; WhatsApp</strong>
+              <a href="tel:+27615193592">061 519 3592</a>
+            </div>
+            <div class="contact-row">
+              <strong>Service Coverage</strong>
+              <span>Ginsberg • Qonce • Bhisho • Zwelitsha • Dimbaza</span>
+            </div>
+            <div style="margin-top: 22px; display: flex; flex-wrap: wrap; gap: 12px;">
+              <a class="btn btn-teal" style="flex: 1;" href="https://wa.me/27615193592?text=Hi%20Bassie%20Motor%20Clinic%2C%20please%20send%20me%20your%20location%20pin%20or%20available%20booking%20times." target="_blank" rel="noopener">
+                WhatsApp BMC
+              </a>
+              <a class="btn btn-cyan" style="flex: 1;" href="tel:+27615193592">
+                Call 061 519 3592
+              </a>
+            </div>
+          </div>
+
+          <iframe
+            class="map-frame"
+            title="Bassie Motor Clinic Ginsberg Map"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=Ginsberg,+King+William's+Town,+5601,+South+Africa&output=embed">
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p><strong>Bassie Motor Clinic (BMC)</strong> • Ginsberg, Qonce (King William's Town) • 061 519 3592</p>
+      <p style="margin-top: 6px;">Vehicle Servicing • Diagnostics • Engine, Brake, Clutch &amp; Suspension Repairs</p>
+      <div class="demo-note">
+        Website built by <a href="https://wa.me/27834656946?text=Hi%20Waylock%20Digital%2C%20I%20saw%20the%20Bassie%20Motor%20Clinic%20website%20and%20would%20like%20to%20enquire%20about%20a%20website%20for%20my%20business." target="_blank" rel="noopener" style="color: var(--teal-bright); text-decoration: none; font-weight: 900;">Waylock Digital</a> — Fast Local Websites for Qonce &amp; Eastern Cape
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("waForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      const name = document.getElementById("clientName").value.trim();
+      const vehicle = document.getElementById("vehicleInfo").value.trim();
+      const service = document.getElementById("serviceType").value;
+      const day = document.getElementById("preferredDay").value.trim() || "Flexible";
+      const details = document.getElementById("details").value.trim() || "Please contact me with availability / quote.";
+
+      const message =
+        "Hi Bassie Motor Clinic (Ginsberg),\n\n" +
+        "Name: " + name + "\n" +
+        "Vehicle: " + vehicle + "\n" +
+        "Service: " + service + "\n" +
+        "Preferred Day: " + day + "\n" +
+        "Details: " + details;
+
+      const url = "https://wa.me/27615193592?text=" + encodeURIComponent(message);
+      window.open(url, "_blank", "noopener");
+    });
+  </script>
+</body>
+</html>

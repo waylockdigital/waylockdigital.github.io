@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Waylock Digital Logo">
+  <defs>
+    <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38e8ff"/>
+      <stop offset="50%" stop-color="#22a7ff"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="44" fill="#080c15"/>
+  <!-- Padlock Shackle -->
+  <path d="M90 92 V68 C90 42 166 42 166 68 V92" fill="none" stroke="url(#shieldGrad)" stroke-width="14" stroke-linecap="round"/>
+  <!-- Shield Outline -->
+  <path d="M128 74 L200 104 V142 C200 185 168 214 128 232 C88 214 56 185 56 142 V104 Z" fill="#0b1322" stroke="url(#shieldGrad)" stroke-width="10" stroke-linejoin="round"/>
+  <!-- Gold Circuit & Keyhole -->
+  <line x1="128" y1="80" x2="128" y2="103" stroke="url(#goldGrad)" stroke-width="3.5"/>
+  <polyline points="117,86 111,94 111,106" fill="none" stroke="url(#goldGrad)" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="111" cy="109" r="3" fill="#fde047"/>
+  <polyline points="139,86 145,94 145,106" fill="none" stroke="url(#goldGrad)" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="145" cy="109" r="3" fill="#fde047"/>
+  <circle cx="128" cy="111" r="8" fill="none" stroke="url(#goldGrad)" stroke-width="4"/>
+  <path d="M124 118 L121 131 H135 L132 118 Z" fill="url(#goldGrad)"/>
+  <!-- Geometric W -->
+  <path d="M78 122 L98 184 L128 148 L158 184 L178 122" fill="none" stroke="url(#shieldGrad)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M78 122 L98 184 L128 148 L158 184 L178 122" fill="none" stroke="#080c15" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
