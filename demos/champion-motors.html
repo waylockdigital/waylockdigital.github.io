@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Champion Motors | Qonce (King William's Town) — Engine Building &amp; Mechanical Repairs</title>
-  <meta name="description" content="Champion Motors in Qonce (King William's Town). Precision engine building, mechanical repairs, servicing, and BMW motorsport expertise led by Dean Ball at 35 Eales Street." />
+  <title>Champion Motors | RMI Approved — King William's Town (Qonce) &amp; Port Elizabeth</title>
+  <meta name="description" content="Champion Motors — RMI Approved Workshop with 32 years of trusted automotive craftsmanship across King William's Town (Qonce) and Port Elizabeth. Managed by Warren Kreusch (Qonce) and founder Dean Ball (PE)." />
   <style>
     :root {
       --bg-main: #070b14;
@@ -16,7 +16,7 @@
       --text-secondary: #dbe6fa;
       --text-muted: #9eb3d9;
 
-      /* Dean Ball / Champion Motors Official Palette: Yellow, Blue & White */
+      /* Dean Ball / Champion Motors Official Palette: Yellow, Blue & White (Zero Red) */
       --accent-yellow: #ffd400;
       --accent-yellow-hover: #ffe14d;
       --accent-blue: #1668f3;
@@ -28,16 +28,8 @@
       --max-width: 1140px;
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      scroll-behavior: smooth;
-      font-size: 18px;
-    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: 18px; }
 
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, sans-serif;
@@ -66,12 +58,12 @@
       z-index: 1000;
     }
 
-    /* Header / Nav */
+    /* Header */
     header {
       position: sticky;
       top: 7px;
       z-index: 999;
-      background: rgba(7, 11, 20, 0.95);
+      background: rgba(7, 11, 20, 0.96);
       backdrop-filter: blur(12px);
       border-bottom: 2px solid var(--border);
     }
@@ -79,7 +71,7 @@
     .nav-wrap {
       max-width: var(--max-width);
       margin: 0 auto;
-      padding: 14px 20px;
+      padding: 13px 20px;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -96,7 +88,7 @@
     }
 
     .brand-mark {
-      width: 52px;
+      width: 54px;
       height: 48px;
       border-radius: 10px;
       background: var(--accent-yellow);
@@ -131,12 +123,7 @@
       text-transform: uppercase;
     }
 
-    nav {
-      display: flex;
-      align-items: center;
-      gap: 22px;
-      flex-wrap: wrap;
-    }
+    nav { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
 
     nav a {
       color: var(--text-secondary);
@@ -145,17 +132,14 @@
       font-size: 0.95rem;
       transition: color 0.15s ease;
     }
-
-    nav a:hover {
-      color: var(--accent-yellow);
-    }
+    nav a:hover { color: var(--accent-yellow); }
 
     .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 10px;
-      padding: 14px 26px;
+      padding: 14px 24px;
       border-radius: 10px;
       font-weight: 900;
       font-size: 1rem;
@@ -164,53 +148,35 @@
       cursor: pointer;
       transition: transform 0.12s ease, background-color 0.15s ease, border-color 0.15s ease;
     }
-
-    .btn:active {
-      transform: scale(0.98);
-    }
+    .btn:active { transform: scale(0.98); }
 
     .btn-yellow {
       background: var(--accent-yellow);
       color: #070b14;
       box-shadow: 0 6px 22px rgba(255, 212, 0, 0.28);
     }
-
-    .btn-yellow:hover {
-      background: var(--accent-yellow-hover);
-      color: #070b14;
-    }
+    .btn-yellow:hover { background: var(--accent-yellow-hover); color: #070b14; }
 
     .btn-blue {
       background: var(--accent-blue);
       color: var(--white);
       box-shadow: 0 6px 22px rgba(22, 104, 243, 0.35);
     }
-
-    .btn-blue:hover {
-      background: var(--accent-blue-hover);
-      color: var(--white);
-    }
+    .btn-blue:hover { background: var(--accent-blue-hover); color: var(--white); }
 
     .btn-outline {
       background: transparent;
       color: var(--white);
       border: 2px solid var(--white);
     }
+    .btn-outline:hover { background: var(--white); color: #070b14; }
 
-    .btn-outline:hover {
-      background: var(--white);
-      color: #070b14;
-    }
-
-    .nav-cta {
-      padding: 10px 18px;
-      font-size: 0.92rem;
-    }
+    .nav-cta { padding: 10px 18px; font-size: 0.92rem; }
 
     /* Hero */
     .hero {
       position: relative;
-      padding: 72px 20px 64px;
+      padding: 68px 20px 64px;
       background:
         radial-gradient(circle at 86% 18%, rgba(255, 212, 0, 0.16), transparent 42%),
         radial-gradient(circle at 14% 82%, rgba(22, 104, 243, 0.28), transparent 48%),
@@ -219,15 +185,8 @@
       overflow: hidden;
     }
 
-    .container {
-      max-width: var(--max-width);
-      margin: 0 auto;
-    }
-
-    .hero .container {
-      position: relative;
-      z-index: 2;
-    }
+    .container { max-width: var(--max-width); margin: 0 auto; }
+    .hero .container { position: relative; z-index: 2; }
 
     .hero-number-watermark {
       position: absolute;
@@ -245,96 +204,62 @@
       z-index: 1;
     }
 
-    .race-plate {
-      display: inline-flex;
-      align-items: center;
-      gap: 14px;
-      background: var(--accent-yellow);
-      color: #070b14;
-      border: 3px solid var(--accent-blue);
-      box-shadow: 0 0 0 2px var(--white);
-      border-radius: 10px;
-      padding: 8px 18px 8px 14px;
-      margin: 10px 0 18px;
-    }
-
-    .race-plate-num {
-      font-size: 2.1rem;
-      font-weight: 900;
-      font-style: italic;
-      line-height: 1;
-      letter-spacing: -1.5px;
-      padding-right: 12px;
-      border-right: 3px solid #070b14;
-    }
-
-    .race-plate-meta {
-      line-height: 1.2;
-      text-transform: uppercase;
-    }
-
-    .race-plate-meta strong {
-      display: block;
-      font-size: 0.95rem;
-      font-weight: 900;
-      letter-spacing: 0.6px;
-      color: #070b14;
-    }
-
-    .race-plate-meta span {
-      display: block;
-      font-size: 0.74rem;
-      font-weight: 800;
-      letter-spacing: 1px;
-      color: #0a3d9c;
-    }
-
-    .location-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: rgba(22, 104, 243, 0.22);
-      border: 2px solid var(--accent-yellow);
-      color: var(--white);
-      padding: 8px 18px;
-      border-radius: 999px;
-      font-weight: 800;
-      font-size: 0.85rem;
-      letter-spacing: 0.9px;
-      text-transform: uppercase;
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
       margin-bottom: 22px;
     }
 
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 18px;
+      border-radius: 999px;
+      font-weight: 900;
+      font-size: 0.84rem;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+    }
+
+    .pill-rmi {
+      background: var(--accent-yellow);
+      color: #070b14;
+      border: 2px solid var(--white);
+    }
+
+    .pill-loc {
+      background: rgba(22, 104, 243, 0.25);
+      border: 2px solid var(--accent-blue);
+      color: var(--white);
+    }
+
     .hero h1 {
-      font-size: clamp(2.1rem, 5vw, 3.6rem);
+      font-size: clamp(2.1rem, 5vw, 3.55rem);
       font-weight: 900;
       line-height: 1.12;
       letter-spacing: -0.5px;
-      max-width: 880px;
+      max-width: 900px;
       margin-bottom: 20px;
       color: var(--white);
     }
 
-    .hero h1 .highlight {
-      color: var(--accent-yellow);
-    }
+    .hero h1 .highlight { color: var(--accent-yellow); }
 
     .hero-sub {
-      font-size: 1.18rem;
+      font-size: 1.16rem;
       font-weight: 500;
       color: var(--text-secondary);
-      max-width: 740px;
+      max-width: 780px;
       margin-bottom: 34px;
     }
-
-    .hero-sub strong {
-      color: var(--white);
-    }
+    .hero-sub strong { color: var(--white); }
 
     .hero-actions {
       display: flex;
       flex-wrap: wrap;
-      gap: 16px;
+      gap: 14px;
       margin-bottom: 44px;
     }
 
@@ -353,6 +278,10 @@
       padding: 18px 20px;
     }
 
+    .stat-box.gold-top {
+      border-top-color: var(--accent-yellow);
+    }
+
     .stat-label {
       font-size: 0.8rem;
       font-weight: 900;
@@ -362,17 +291,10 @@
       margin-bottom: 4px;
     }
 
-    .stat-value {
-      font-size: 1.08rem;
-      font-weight: 800;
-      color: var(--white);
-    }
+    .stat-value { font-size: 1.08rem; font-weight: 800; color: var(--white); }
 
-    /* Section Styling */
-    section {
-      padding: 68px 20px;
-      border-bottom: 2px solid var(--border);
-    }
+    /* Sections */
+    section { padding: 68px 20px; border-bottom: 2px solid var(--border); }
 
     .section-tag {
       display: inline-block;
@@ -395,8 +317,161 @@
     .section-lead {
       font-size: 1.08rem;
       color: var(--text-secondary);
-      max-width: 720px;
+      max-width: 760px;
       margin-bottom: 36px;
+    }
+
+    /* Two Branches Section */
+    .branches-section {
+      background: var(--bg-surface);
+    }
+
+    .branches-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 24px;
+    }
+
+    .branch-card {
+      background: var(--bg-card);
+      border: 2px solid var(--border);
+      border-radius: var(--radius);
+      padding: 30px;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .branch-card.kwt { border-top: 6px solid var(--accent-yellow); }
+    .branch-card.pe { border-top: 6px solid var(--accent-blue); }
+
+    .branch-badge {
+      display: inline-block;
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      margin-bottom: 14px;
+    }
+
+    .branch-card.kwt .branch-badge {
+      background: var(--accent-yellow);
+      color: #070b14;
+    }
+
+    .branch-card.pe .branch-badge {
+      background: var(--accent-blue);
+      color: var(--white);
+    }
+
+    .branch-card h3 {
+      font-size: 1.5rem;
+      font-weight: 900;
+      margin-bottom: 6px;
+      color: var(--white);
+    }
+
+    .branch-manager {
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--accent-yellow);
+      margin-bottom: 18px;
+    }
+
+    .branch-info {
+      border-top: 1px solid var(--border);
+      margin-bottom: 22px;
+    }
+
+    .branch-row {
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .branch-row strong {
+      display: block;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--accent-sky);
+      margin-bottom: 2px;
+    }
+
+    .branch-row a,
+    .branch-row span {
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: var(--white);
+      text-decoration: none;
+      word-break: break-word;
+    }
+
+    .branch-row a:hover {
+      color: var(--accent-yellow);
+      text-decoration: underline;
+    }
+
+    .branch-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    /* RMI Banner */
+    .rmi-banner {
+      background: linear-gradient(135deg, #0d1d3d 0%, #10182b 100%);
+      border: 2px solid var(--accent-yellow);
+      border-radius: var(--radius);
+      padding: 26px 30px;
+      margin-bottom: 38px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .rmi-banner h3 {
+      font-size: 1.4rem;
+      font-weight: 900;
+      color: var(--accent-yellow);
+      margin-bottom: 6px;
+    }
+
+    .rmi-banner p {
+      color: var(--text-secondary);
+      max-width: 680px;
+      font-size: 1.02rem;
+    }
+
+    .rmi-seal {
+      background: var(--accent-yellow);
+      color: #070b14;
+      border: 3px solid var(--accent-blue);
+      box-shadow: 0 0 0 2px var(--white);
+      border-radius: 12px;
+      padding: 12px 20px;
+      text-align: center;
+      font-weight: 900;
+      line-height: 1.15;
+      text-transform: uppercase;
+    }
+
+    .rmi-seal big {
+      display: block;
+      font-size: 1.5rem;
+      letter-spacing: 1px;
+    }
+
+    .rmi-seal small {
+      display: block;
+      font-size: 0.74rem;
+      letter-spacing: 1px;
+      color: #0a3d9c;
     }
 
     /* Services Grid */
@@ -413,11 +488,7 @@
       padding: 26px;
       transition: border-color 0.15s ease, transform 0.15s ease;
     }
-
-    .service-card:hover {
-      border-color: var(--accent-yellow);
-      transform: translateY(-3px);
-    }
+    .service-card:hover { border-color: var(--accent-yellow); transform: translateY(-3px); }
 
     .service-icon {
       width: 52px;
@@ -432,28 +503,14 @@
     }
 
     .service-icon svg {
-      width: 26px;
-      height: 26px;
-      stroke: currentColor;
-      fill: none;
-      stroke-width: 2.2;
-      stroke-linecap: round;
-      stroke-linejoin: round;
+      width: 26px; height: 26px; stroke: currentColor; fill: none;
+      stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round;
     }
 
-    .service-card h3 {
-      font-size: 1.25rem;
-      font-weight: 800;
-      margin-bottom: 10px;
-      color: var(--white);
-    }
+    .service-card h3 { font-size: 1.25rem; font-weight: 800; margin-bottom: 10px; color: var(--white); }
+    .service-card p { color: var(--text-secondary); font-size: 0.98rem; }
 
-    .service-card p {
-      color: var(--text-secondary);
-      font-size: 0.98rem;
-    }
-
-    /* Motorsport / Dean Ball Section */
+    /* Motorsport & Heritage Section */
     .motorsport-section {
       background:
         linear-gradient(135deg, rgba(22, 104, 243, 0.18), rgba(255, 212, 0, 0.08)),
@@ -467,12 +524,7 @@
       align-items: center;
     }
 
-    .achievement-list {
-      list-style: none;
-      display: grid;
-      gap: 14px;
-      margin-top: 22px;
-    }
+    .achievement-list { list-style: none; display: grid; gap: 14px; margin-top: 22px; }
 
     .achievement-list li {
       background: var(--bg-card);
@@ -487,11 +539,8 @@
     }
 
     .achievement-list li span {
-      display: block;
-      font-weight: 500;
-      color: var(--text-secondary);
-      font-size: 0.95rem;
-      margin-top: 4px;
+      display: block; font-weight: 500; color: var(--text-secondary);
+      font-size: 0.95rem; margin-top: 4px;
     }
 
     .pedigree-card {
@@ -504,48 +553,33 @@
     }
 
     .pedigree-stripe {
-      position: absolute;
-      top: 0;
-      left: 0;
-      right: 0;
-      height: 7px;
-      background: linear-gradient(
-        90deg,
-        var(--accent-yellow) 33.3%,
-        var(--accent-blue) 33.3%,
-        var(--accent-blue) 66.6%,
-        var(--white) 66.6%
-      );
+      position: absolute; top: 0; left: 0; right: 0; height: 7px;
+      background: linear-gradient(90deg, var(--accent-yellow) 33.3%, var(--accent-blue) 33.3%, var(--accent-blue) 66.6%, var(--white) 66.6%);
     }
 
-    .pedigree-card h3 {
-      font-size: 1.45rem;
-      font-weight: 900;
-      margin-bottom: 12px;
-      margin-top: 8px;
-      color: var(--accent-yellow);
+    .race-plate {
+      display: inline-flex; align-items: center; gap: 14px;
+      background: var(--accent-yellow); color: #070b14;
+      border: 3px solid var(--accent-blue); box-shadow: 0 0 0 2px var(--white);
+      border-radius: 10px; padding: 8px 18px 8px 14px; margin: 10px 0 18px;
     }
 
-    .pedigree-card p {
-      color: var(--text-secondary);
-      margin-bottom: 18px;
-      font-size: 1.02rem;
+    .race-plate-num {
+      font-size: 2.1rem; font-weight: 900; font-style: italic; line-height: 1;
+      letter-spacing: -1.5px; padding-right: 12px; border-right: 3px solid #070b14;
     }
 
-    .badge-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
+    .race-plate-meta { line-height: 1.2; text-transform: uppercase; }
+    .race-plate-meta strong { display: block; font-size: 0.95rem; font-weight: 900; letter-spacing: 0.6px; color: #070b14; }
+    .race-plate-meta span { display: block; font-size: 0.74rem; font-weight: 800; letter-spacing: 1px; color: #0a3d9c; }
 
+    .pedigree-card h3 { font-size: 1.42rem; font-weight: 900; margin-bottom: 12px; color: var(--accent-yellow); }
+    .pedigree-card p { color: var(--text-secondary); margin-bottom: 18px; font-size: 1.02rem; }
+
+    .badge-row { display: flex; flex-wrap: wrap; gap: 10px; }
     .badge {
-      background: var(--bg-card);
-      border: 1.5px solid var(--accent-blue);
-      color: var(--white);
-      padding: 7px 14px;
-      border-radius: 8px;
-      font-weight: 800;
-      font-size: 0.85rem;
+      background: var(--bg-card); border: 1.5px solid var(--accent-blue);
+      color: var(--white); padding: 7px 14px; border-radius: 8px; font-weight: 800; font-size: 0.85rem;
     }
 
     /* WhatsApp Booking Form */
@@ -555,7 +589,7 @@
       border-top: 5px solid var(--accent-yellow);
       border-radius: var(--radius);
       padding: 32px;
-      max-width: 780px;
+      max-width: 820px;
     }
 
     .form-grid {
@@ -565,139 +599,41 @@
       margin-bottom: 18px;
     }
 
-    label {
-      display: block;
-      font-weight: 800;
-      font-size: 0.94rem;
-      margin-bottom: 8px;
-      color: var(--white);
-    }
+    label { display: block; font-weight: 800; font-size: 0.94rem; margin-bottom: 8px; color: var(--white); }
 
-    input,
-    select,
-    textarea {
-      width: 100%;
-      padding: 14px 16px;
-      border-radius: 10px;
-      border: 2px solid var(--border);
-      background: var(--bg-main);
-      color: var(--white);
-      font-size: 1rem;
-      font-weight: 600;
-      font-family: inherit;
+    input, select, textarea {
+      width: 100%; padding: 14px 16px; border-radius: 10px;
+      border: 2px solid var(--border); background: var(--bg-main);
+      color: var(--white); font-size: 1rem; font-weight: 600; font-family: inherit;
     }
+    input:focus, select:focus, textarea:focus { outline: none; border-color: var(--accent-yellow); }
+    textarea { min-height: 110px; resize: vertical; margin-bottom: 20px; }
 
-    input:focus,
-    select:focus,
-    textarea:focus {
-      outline: none;
-      border-color: var(--accent-yellow);
-    }
-
-    textarea {
-      min-height: 110px;
-      resize: vertical;
-      margin-bottom: 20px;
-    }
-
-    /* Contact & Map */
-    .contact-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 24px;
-    }
-
-    .contact-card {
-      background: var(--bg-card);
-      border: 2px solid var(--border);
-      border-radius: var(--radius);
-      padding: 28px;
-    }
-
-    .contact-row {
-      padding: 14px 0;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .contact-row:last-child {
-      border-bottom: none;
-    }
-
-    .contact-row strong {
-      display: block;
-      font-size: 0.85rem;
-      text-transform: uppercase;
-      letter-spacing: 1px;
-      color: var(--accent-yellow);
-      margin-bottom: 4px;
-    }
-
-    .contact-row a,
-    .contact-row span {
-      font-size: 1.15rem;
-      font-weight: 800;
-      color: var(--white);
-      text-decoration: none;
-    }
-
-    .contact-row a:hover {
-      color: var(--accent-yellow);
-      text-decoration: underline;
-    }
-
+    /* Map */
     .map-frame {
-      width: 100%;
-      min-height: 360px;
-      border: 2px solid var(--accent-blue);
-      border-radius: var(--radius);
-      background: var(--bg-card);
+      width: 100%; min-height: 340px; border: 2px solid var(--accent-blue);
+      border-radius: var(--radius); background: var(--bg-card); margin-top: 28px;
     }
 
     /* Footer */
     footer {
-      padding: 36px 20px;
-      background: #04070e;
-      text-align: center;
-      color: var(--text-muted);
-      font-size: 0.94rem;
+      padding: 38px 20px; background: #04070e; text-align: center;
+      color: var(--text-muted); font-size: 0.94rem;
     }
-
-    footer strong {
-      color: var(--white);
-    }
+    footer strong { color: var(--white); }
 
     .demo-note {
-      margin-top: 12px;
-      display: inline-block;
-      padding: 8px 16px;
-      border-radius: 8px;
-      background: var(--bg-card);
-      border: 1.5px solid var(--accent-blue);
-      color: var(--text-secondary);
-      font-size: 0.86rem;
-    }
-
-    .demo-note strong {
-      color: var(--accent-yellow);
+      margin-top: 14px; display: inline-block; padding: 8px 16px; border-radius: 8px;
+      background: var(--bg-card); border: 1.5px solid var(--accent-blue);
+      color: var(--text-secondary); font-size: 0.86rem;
     }
 
     @media (max-width: 640px) {
-      .nav-wrap {
-        justify-content: center;
-      }
-      nav {
-        justify-content: center;
-        gap: 14px;
-      }
-      .hero {
-        padding: 48px 16px 44px;
-      }
-      .btn {
-        width: 100%;
-      }
-      .booking-box {
-        padding: 22px;
-      }
+      .nav-wrap { justify-content: center; }
+      nav { justify-content: center; gap: 14px; }
+      .hero { padding: 48px 16px 44px; }
+      .btn { width: 100%; }
+      .booking-box { padding: 22px; }
     }
   </style>
 </head>
@@ -710,16 +646,16 @@
         <div class="brand-mark" aria-label="Racing Number 15">#15</div>
         <div class="brand-text">
           <strong>Champion Motors</strong>
-          <span>Qonce • Car #15 • Eastern Cape</span>
+          <span>RMI Approved • Qonce &amp; Port Elizabeth</span>
         </div>
       </a>
 
       <nav aria-label="Main navigation">
+        <a href="#branches">Branches</a>
         <a href="#services">Services</a>
-        <a href="#motorsport">Motorsport</a>
+        <a href="#motorsport">32 Years &amp; #15</a>
         <a href="#book">Book In</a>
-        <a href="#contact">Location</a>
-        <a class="btn btn-yellow nav-cta" href="tel:+27828939625">Call 082 893 9625</a>
+        <a class="btn btn-yellow nav-cta" href="#branches">Contact a Branch</a>
       </nav>
     </div>
   </header>
@@ -729,58 +665,183 @@
     <section class="hero">
       <div class="hero-number-watermark" aria-hidden="true">#15</div>
       <div class="container">
-        <div class="location-pill">Car #15 • 35 Eales Street • Qonce (King William's Town)</div>
+        <div class="pill-row">
+          <span class="pill pill-rmi">RMI Approved Workshop</span>
+          <span class="pill pill-loc">32 Years Strong • King William's Town (Qonce) &amp; Port Elizabeth</span>
+        </div>
+
         <h1>
-          Track-Proven <span class="highlight">Engine Building</span> &amp; Mechanical Repairs
+          32 Years of <span class="highlight">Track-Proven</span> Automotive &amp; Engine Excellence
         </h1>
         <p class="hero-sub">
-          Led by <strong>Dean Ball</strong>, Champion Motors brings national motorsport engineering
-          and honest workshop craftsmanship to Qonce, Bhisho, and the greater Eastern Cape.
-          From everyday servicing to full race-spec engine builds — done right the first time.
+          Founded by <strong>Dean Ball</strong> and trusted across the Eastern Cape for
+          <strong>32 years</strong>, <strong>Champion Motors</strong> is an
+          <strong>RMI Approved</strong> automotive workshop serving both
+          <strong>King William's Town (Qonce)</strong> — managed by <strong>Warren Kreusch</strong>
+          (26 years with the company) — and <strong>Port Elizabeth (Gqeberha)</strong>.
         </p>
 
         <div class="hero-actions">
-          <a class="btn btn-yellow" href="https://wa.me/27834656946?text=Hi%20Champion%20Motors%2C%20I%20would%20like%20to%20book%20a%20vehicle%20in%20or%20request%20a%20quote." target="_blank" rel="noopener">
-            WhatsApp Workshop
+          <a class="btn btn-yellow" href="https://wa.me/27828939625?text=Hi%20Warren%20at%20Champion%20Motors%20(King%20William's%20Town)%2C%20I%20would%20like%20to%20book%20a%20vehicle%20in%20or%20request%20a%20quote." target="_blank" rel="noopener">
+            WhatsApp Qonce Branch (Warren)
           </a>
-          <a class="btn btn-blue" href="tel:+27828939625">
-            Call 082 893 9625
+          <a class="btn btn-blue" href="https://wa.me/27828895186?text=Hi%20Dean%20at%20Champion%20Motors%20(Port%20Elizabeth)%2C%20I%20would%20like%20to%20enquire%20about%20a%20booking%20or%20quote." target="_blank" rel="noopener">
+            WhatsApp PE Branch (Dean)
           </a>
           <a class="btn btn-outline" href="#book">
-            Request a Quote
+            Book Vehicle Online
           </a>
         </div>
 
         <div class="stats-grid">
-          <div class="stat-box">
-            <div class="stat-label">Workshop Address</div>
-            <div class="stat-value">35 Eales Street, Qonce, 5601</div>
+          <div class="stat-box gold-top">
+            <div class="stat-label">Accreditation</div>
+            <div class="stat-value">RMI Approved Workshop</div>
           </div>
           <div class="stat-box">
-            <div class="stat-label">Trading Hours</div>
-            <div class="stat-value">Mon – Fri: 08:00 – 17:00</div>
+            <div class="stat-label">Track Record</div>
+            <div class="stat-value">32 Years in Business</div>
+          </div>
+          <div class="stat-box gold-top">
+            <div class="stat-label">King William's Town (Qonce)</div>
+            <div class="stat-value">Warren Kreusch • 082 893 9625</div>
           </div>
           <div class="stat-box">
-            <div class="stat-label">Direct Contact</div>
-            <div class="stat-value">082 893 9625 / 043 642 5781</div>
-          </div>
-          <div class="stat-box">
-            <div class="stat-label">Specialty</div>
-            <div class="stat-value">All Makes • Engines • BMW Race Prep</div>
+            <div class="stat-label">Port Elizabeth (Gqeberha)</div>
+            <div class="stat-value">Dean Ball • 082 889 5186</div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- SERVICES -->
+    <!-- TWO BRANCHES -->
+    <section id="branches" class="branches-section">
+      <div class="container">
+        <span class="section-tag">Our Two Eastern Cape Branches</span>
+        <h2>King William's Town (Qonce) &amp; Port Elizabeth</h2>
+        <p class="section-lead">
+          Two established RMI Approved workshops backed by decades of loyal, hands-on leadership.
+          Reach your nearest branch directly by phone, WhatsApp, or email.
+        </p>
+
+        <div class="branches-grid">
+          <!-- KING / QONCE BRANCH -->
+          <article class="branch-card kwt">
+            <div>
+              <span class="branch-badge">King William's Town / Qonce Branch</span>
+              <h3>Champion Motors — Qonce</h3>
+              <div class="branch-manager">Managed by Warren Kreusch • 26 Years with Champion Motors</div>
+
+              <div class="branch-info">
+                <div class="branch-row">
+                  <strong>Workshop Address</strong>
+                  <span>35 Eales Street, Qonce (King William's Town), 5601</span>
+                </div>
+                <div class="branch-row">
+                  <strong>Mobile / WhatsApp (Warren)</strong>
+                  <a href="tel:+27828939625">082 893 9625</a>
+                </div>
+                <div class="branch-row">
+                  <strong>Workshop Landline</strong>
+                  <a href="tel:+27436425781">043 642 5781</a>
+                </div>
+                <div class="branch-row">
+                  <strong>Email</strong>
+                  <a href="mailto:championmotors@alphainet.co.za">championmotors@alphainet.co.za</a>
+                </div>
+                <div class="branch-row">
+                  <strong>Trading Hours</strong>
+                  <span>Mon – Fri: 08:00 – 17:00</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="branch-actions">
+              <a class="btn btn-yellow" style="flex: 1;" href="https://wa.me/27828939625?text=Hi%20Warren%20(Champion%20Motors%20Qonce)%2C%20I%20would%20like%20to%20book%20a%20vehicle%20or%20get%20a%20quote." target="_blank" rel="noopener">
+                WhatsApp Warren
+              </a>
+              <a class="btn btn-blue" style="flex: 1;" href="tel:+27828939625">
+                Call 082 893 9625
+              </a>
+            </div>
+          </article>
+
+          <!-- PORT ELIZABETH BRANCH -->
+          <article class="branch-card pe">
+            <div>
+              <span class="branch-badge">Port Elizabeth / Gqeberha Branch</span>
+              <h3>Champion Motors — Port Elizabeth</h3>
+              <div class="branch-manager">Dean Ball • Founder &amp; Engine Builder (32 Years)</div>
+
+              <div class="branch-info">
+                <div class="branch-row">
+                  <strong>Location</strong>
+                  <span>Port Elizabeth (Gqeberha), Eastern Cape</span>
+                </div>
+                <div class="branch-row">
+                  <strong>Mobile / WhatsApp (Dean)</strong>
+                  <a href="tel:+27828895186">082 889 5186</a>
+                </div>
+                <div class="branch-row">
+                  <strong>Email</strong>
+                  <a href="mailto:championkwt@alphainet.co.za">championkwt@alphainet.co.za</a>
+                </div>
+                <div class="branch-row">
+                  <strong>Specialty</strong>
+                  <span>All Makes Servicing • Engine Builds • BMW &amp; Motorsport Prep</span>
+                </div>
+                <div class="branch-row">
+                  <strong>Status</strong>
+                  <span>RMI Approved Workshop</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="branch-actions">
+              <a class="btn btn-blue" style="flex: 1;" href="https://wa.me/27828895186?text=Hi%20Dean%20(Champion%20Motors%20PE)%2C%20I%20would%20like%20to%20enquire%20about%20a%20booking%20or%20quote." target="_blank" rel="noopener">
+                WhatsApp Dean
+              </a>
+              <a class="btn btn-yellow" style="flex: 1;" href="tel:+27828895186">
+                Call 082 889 5186
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <iframe
+          class="map-frame"
+          title="Champion Motors Qonce Branch Map"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps?q=35+Eales+Street,+King+William's+Town,+5601,+South+Africa&output=embed">
+        </iframe>
+      </div>
+    </section>
+
+    <!-- SERVICES & RMI -->
     <section id="services">
       <div class="container">
         <span class="section-tag">Workshop Services</span>
-        <h2>Complete Automotive Care Under One Roof</h2>
+        <h2>RMI Approved Mechanical Care Under One Roof</h2>
         <p class="section-lead">
-          Whether it is your daily commuter, work bakkie, or weekend track machine,
-          every vehicle gets careful diagnosis and skilled workmanship.
+          From daily commuters, family SUVs, and work bakkies to precision performance engines —
+          every vehicle gets honest diagnosis and 32 years of proven workmanship.
         </p>
+
+        <div class="rmi-banner">
+          <div>
+            <h3>Proudly RMI Approved — Peace of Mind Guaranteed</h3>
+            <p>
+              As an accredited member of the <strong>Retail Motor Industry Organisation (RMI)</strong>,
+              Champion Motors upholds strict standards of mechanical excellence, ethical pricing,
+              quality parts, and customer protection across both branches.
+            </p>
+          </div>
+          <div class="rmi-seal">
+            <big>RMI</big>
+            <small>Approved Workshop</small>
+          </div>
+        </div>
 
         <div class="services-grid">
           <article class="service-card">
@@ -789,8 +850,8 @@
             </div>
             <h3>Major &amp; Minor Servicing</h3>
             <p>
-              Full scheduled maintenance, oil and filter services, spark plugs, belts,
-              fluids, and thorough multi-point safety checks to keep your vehicle reliable.
+              Scheduled oil and filter services, spark plugs, belts, fluids, and full multi-point
+              RMI-standard safety inspections to keep your vehicle reliable.
             </p>
           </article>
 
@@ -800,8 +861,8 @@
             </div>
             <h3>Engine Rebuilds &amp; Overhauls</h3>
             <p>
-              Precision cylinder head work, bottom-end rebuilds, timing systems, and
-              complete engine assembly built to tight mechanical tolerances.
+              Precision cylinder head work, bottom-end rebuilds, timing systems, and complete
+              engine assembly built to exacting tolerances.
             </p>
           </article>
 
@@ -811,8 +872,8 @@
             </div>
             <h3>Mechanical Repairs</h3>
             <p>
-              Brakes, clutches, suspension, cooling systems, drivetrains, and fault-finding
-              for petrol and diesel passenger vehicles and bakkies.
+              Brakes, clutches, suspension, cooling systems, drivetrains, and expert fault-finding
+              for petrol and diesel passenger cars and bakkies.
             </p>
           </article>
 
@@ -823,7 +884,7 @@
             <h3>BMW &amp; Performance Specialists</h3>
             <p>
               Deep hands-on expertise with BMW platforms (including E36 &amp; turbo setups),
-              performance upgrades, and reliability-focused tuning prep.
+              performance upgrades, and reliability-focused preparation.
             </p>
           </article>
 
@@ -833,8 +894,8 @@
             </div>
             <h3>Motorsport Preparation</h3>
             <p>
-              Custom race engine building, endurance preparation, and track setup backed by
-              years of real-world circuit racing across South Africa.
+              Custom race engine building, endurance preparation, and circuit setup backed by
+              years of real-world racing victories across South Africa.
             </p>
           </article>
 
@@ -844,27 +905,32 @@
             </div>
             <h3>Diagnostics &amp; Pre-Trip Checks</h3>
             <p>
-              Accurate mechanical troubleshooting before you buy a used car or head out
-              on a long-distance trip — saving you costly surprises later.
+              Accurate mechanical troubleshooting before you buy a pre-owned car or head out
+              on a long-distance trip — preventing costly breakdowns.
             </p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- MOTORSPORT PEDIGREE -->
+    <!-- HERITAGE & MOTORSPORT PEDIGREE -->
     <section id="motorsport" class="motorsport-section">
       <div class="container">
         <div class="motorsport-grid">
           <div>
-            <span class="section-tag">Motorsport Pedigree</span>
-            <h2>Built by a Racer. Trusted by Qonce.</h2>
+            <span class="section-tag">32 Years &amp; Motorsport Pedigree</span>
+            <h2>Built on Loyalty. Proven on the Track.</h2>
             <p class="section-lead" style="margin-bottom: 18px;">
-              <strong>Dean Ball</strong> is not just a mechanic — he is a proven South African
-              circuit racer and engine builder whose work is tested flat-out on the track.
+              For <strong>32 years</strong>, <strong>Dean Ball</strong> and long-standing King
+              branch manager <strong>Warren Kreusch (26 years with Champion Motors)</strong> have
+              built a reputation across the Eastern Cape for rock-solid engineering.
             </p>
 
             <ul class="achievement-list">
+              <li>
+                32 Years Serving Eastern Cape Motorists
+                <span>Three decades of repeat customers across Qonce, Bhisho, East London, and Port Elizabeth — plus 26 years of dedicated management by Warren Kreusch in King William's Town.</span>
+              </li>
               <li>
                 PE 3-Hour Endurance Race — Overall Winner
                 <span>Claimed overall victory at Aldo Scribante Raceway — proving unmatched mechanical reliability under relentless endurance pressure.</span>
@@ -872,10 +938,6 @@
               <li>
                 BMW ///M Performance Parts Race Series &amp; Extreme Festival
                 <span>Campaigning the #15 Champion Motors BMW E36 Turbo against South Africa's toughest national competition.</span>
-              </li>
-              <li>
-                Respected Race Engine Builder
-                <span>Trusted by fellow Eastern Cape and national competitors to build strong, dependable high-performance engines.</span>
               </li>
             </ul>
           </div>
@@ -889,21 +951,21 @@
                 <span>Champion Motors Racing</span>
               </div>
             </div>
-            <h3>Why Track Experience Matters for Your Daily Car</h3>
+            <h3>Why Track Discipline Matters for Your Everyday Car</h3>
             <p>
               In endurance racing, a single loose bolt or shortcut ends your race.
               At <strong>Champion Motors</strong>, that exact same discipline, cleanliness,
-              and attention to detail goes into every service, brake job, and engine repair
-              we do for our Qonce and Bhisho customers.
+              and attention to detail goes into every RMI-approved service, brake job, and
+              engine repair at both our Qonce and Port Elizabeth branches.
             </p>
             <p style="margin-bottom: 24px;">
-              No guesswork. No unnecessary parts. Just honest advice and rock-solid mechanical work.
+              No guesswork. No shortcuts. Just 32 years of honest advice and dependable work.
             </p>
             <div class="badge-row">
+              <span class="badge" style="border-color: var(--accent-yellow); color: var(--accent-yellow);">RMI Approved</span>
               <span class="badge" style="border-color: var(--accent-yellow); color: var(--accent-yellow);">Racing #15</span>
-              <span class="badge">Qonce Local</span>
-              <span class="badge">Engine Builder</span>
-              <span class="badge">Endurance Winner</span>
+              <span class="badge">32 Years Est.</span>
+              <span class="badge">Qonce &amp; PE</span>
               <span class="badge">BMW Turbo Specialist</span>
             </div>
           </div>
@@ -911,29 +973,37 @@
       </div>
     </section>
 
-    <!-- WHATSAPP QUICK BOOKING -->
+    <!-- SMART TWO-BRANCH WHATSAPP BOOKING -->
     <section id="book">
       <div class="container">
         <span class="section-tag">Fast Booking</span>
         <h2>Book Your Vehicle In via WhatsApp</h2>
         <p class="section-lead">
-          Fill in your vehicle details below and tap the button — it opens WhatsApp with your
-          message already written and ready to send straight to Champion Motors.
+          Choose your nearest branch below — tapping the yellow button opens WhatsApp directly
+          with <strong>Warren (Qonce)</strong> or <strong>Dean (Port Elizabeth)</strong> with
+          your booking message already typed out!
         </p>
 
         <form class="booking-box" id="waForm">
           <div class="form-grid">
             <div>
-              <label for="clientName">Your Name</label>
-              <input type="text" id="clientName" placeholder="e.g. Sipho M." required />
+              <label for="branchSelect">Select Branch</label>
+              <select id="branchSelect">
+                <option value="kwt">King William's Town (Qonce) — Warren Kreusch (082 893 9625)</option>
+                <option value="pe">Port Elizabeth (Gqeberha) — Dean Ball (082 889 5186)</option>
+              </select>
             </div>
             <div>
-              <label for="vehicleInfo">Vehicle Make, Model &amp; Year</label>
-              <input type="text" id="vehicleInfo" placeholder="e.g. 2016 Toyota Hilux / BMW 328i" required />
+              <label for="clientName">Your Name</label>
+              <input type="text" id="clientName" placeholder="e.g. Sipho / Johan" required />
             </div>
           </div>
 
           <div class="form-grid">
+            <div>
+              <label for="vehicleInfo">Vehicle Make, Model &amp; Year</label>
+              <input type="text" id="vehicleInfo" placeholder="e.g. 2018 Toyota Hilux / BMW 328i" required />
+            </div>
             <div>
               <label for="serviceType">Service Needed</label>
               <select id="serviceType">
@@ -945,9 +1015,16 @@
                 <option value="General Quote / Enquiry">General Quote / Enquiry</option>
               </select>
             </div>
+          </div>
+
+          <div class="form-grid">
             <div>
               <label for="preferredDay">Preferred Day</label>
               <input type="text" id="preferredDay" placeholder="e.g. This Thursday morning" />
+            </div>
+            <div>
+              <label for="contactPhone">Your Callback Number (Optional)</label>
+              <input type="tel" id="contactPhone" placeholder="e.g. 082 000 0000" />
             </div>
           </div>
 
@@ -962,60 +1039,16 @@
         </form>
       </div>
     </section>
-
-    <!-- CONTACT & LOCATION -->
-    <section id="contact">
-      <div class="container">
-        <span class="section-tag">Find Us</span>
-        <h2>Visit Champion Motors in Qonce</h2>
-        <p class="section-lead">
-          Conveniently located in King William's Town (Qonce), minutes from Bhisho and Zwelitsha.
-        </p>
-
-        <div class="contact-grid">
-          <div class="contact-card">
-            <div class="contact-row">
-              <strong>Workshop Address</strong>
-              <span>35 Eales Street, Qonce (King William's Town), 5601, Eastern Cape</span>
-            </div>
-            <div class="contact-row">
-              <strong>Mobile / WhatsApp</strong>
-              <a href="tel:+27828939625">082 893 9625</a>
-            </div>
-            <div class="contact-row">
-              <strong>Workshop Landline</strong>
-              <a href="tel:+27436425781">043 642 5781</a>
-            </div>
-            <div class="contact-row">
-              <strong>Trading Hours</strong>
-              <span>Mon – Fri: 08:00 – 17:00<br />Sat &amp; Sun: Closed</span>
-            </div>
-            <div style="margin-top: 22px; display: flex; flex-wrap: wrap; gap: 12px;">
-              <a class="btn btn-blue" style="flex: 1;" href="https://www.google.com/maps/search/?api=1&query=35+Eales+Street+King+William's+Town+5601" target="_blank" rel="noopener">
-                Open in Google Maps
-              </a>
-              <a class="btn btn-yellow" style="flex: 1;" href="https://wa.me/27834656946" target="_blank" rel="noopener">
-                WhatsApp Now
-              </a>
-            </div>
-          </div>
-
-          <iframe
-            class="map-frame"
-            title="Champion Motors Qonce Map"
-            loading="lazy"
-            referrerpolicy="no-referrer-when-downgrade"
-            src="https://www.google.com/maps?q=35+Eales+Street,+King+William's+Town,+5601,+South+Africa&output=embed">
-          </iframe>
-        </div>
-      </div>
-    </section>
   </main>
 
   <footer>
     <div class="container">
-      <p><strong>Champion Motors</strong> • 35 Eales Street, Qonce (King William's Town), Eastern Cape</p>
-      <p style="margin-top: 6px;">Engine Building • Mechanical Repairs • Motorsport Expertise</p>
+      <p><strong>Champion Motors</strong> • RMI Approved Workshop • 32 Years Serving the Eastern Cape</p>
+      <p style="margin-top: 6px;">
+        <strong>Qonce (KWT):</strong> Warren Kreusch • 082 893 9625 • championmotors@alphainet.co.za
+        &nbsp;|&nbsp;
+        <strong>Port Elizabeth:</strong> Dean Ball • 082 889 5186 • championkwt@alphainet.co.za
+      </p>
       <div class="demo-note">
         Website built by <a href="https://wa.me/27834656946?text=Hi%20Waylock%20Digital%2C%20I%20saw%20the%20Champion%20Motors%20website%20and%20would%20like%20to%20enquire%20about%20a%20website%20for%20my%20business." target="_blank" rel="noopener" style="color: var(--accent-yellow); text-decoration: none; font-weight: 900;">Waylock Digital</a> — Fast Local Websites for Qonce &amp; Eastern Cape
       </div>
@@ -1025,21 +1058,29 @@
   <script>
     document.getElementById("waForm").addEventListener("submit", function (e) {
       e.preventDefault();
+      const branch = document.getElementById("branchSelect").value;
       const name = document.getElementById("clientName").value.trim();
       const vehicle = document.getElementById("vehicleInfo").value.trim();
       const service = document.getElementById("serviceType").value;
       const day = document.getElementById("preferredDay").value.trim() || "Flexible";
-      const details = document.getElementById("details").value.trim() || "Please contact me with availability.";
+      const phone = document.getElementById("contactPhone").value.trim();
+      const details = document.getElementById("details").value.trim() || "Please contact me with availability / quote.";
+
+      const targetNumber = branch === "pe" ? "27828895186" : "27828939625";
+      const greeting = branch === "pe"
+        ? "Hi Dean (Champion Motors — Port Elizabeth),"
+        : "Hi Warren (Champion Motors — King William's Town / Qonce),";
 
       const message =
-        "Hi Champion Motors (Qonce),\n\n" +
+        greeting + "\n\n" +
         "Name: " + name + "\n" +
+        (phone ? "Phone: " + phone + "\n" : "") +
         "Vehicle: " + vehicle + "\n" +
         "Service: " + service + "\n" +
         "Preferred Day: " + day + "\n" +
         "Details: " + details;
 
-      const url = "https://wa.me/27834656946?text=" + encodeURIComponent(message);
+      const url = "https://wa.me/" + targetNumber + "?text=" + encodeURIComponent(message);
       window.open(url, "_blank", "noopener");
     });
   </script>
